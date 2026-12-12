@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-01)
+## Unreleased (2026-12-12)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`c69f53f`](https://github.com/stdlib-js/stdlib/commit/c69f53fa564fed921ec7e19328e8396cb7ce7214) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/stdev` [(#17369)](https://github.com/stdlib-js/stdlib/pull/17369) _(by Razeen Shaheed)_
 -   [`d3eaad3`](https://github.com/stdlib-js/stdlib/commit/d3eaad35f633c731ce8112190d74bb2a7577e1e8) - **chore:** clean-up [(#15039)](https://github.com/stdlib-js/stdlib/pull/15039) _(by Philipp Burckhardt, Athan Reines)_
 -   [`83cf8cb`](https://github.com/stdlib-js/stdlib/commit/83cf8cb781c22616439e2d8c45833cb3a3c5fcd6) - **test:** migrate `stats/base/dists/planck/stdev` to ULP-based assertions [(#14395)](https://github.com/stdlib-js/stdlib/pull/14395) _(by Athan Reines)_
 -   [`8975f00`](https://github.com/stdlib-js/stdlib/commit/8975f00a25cb5ce66c932529659354ae5d8454dd) - **docs:** update descriptions [(#13219)](https://github.com/stdlib-js/stdlib/pull/13219) _(by Philipp Burckhardt)_
@@ -28,11 +29,12 @@
 
 ### Contributors
 
-A total of 3 people contributed to this release. Thank you to the following contributors:
+A total of 4 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Karan Anand
 -   Philipp Burckhardt
+-   Razeen Shaheed
 
 </section>
 
